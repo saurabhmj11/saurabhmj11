@@ -1,4 +1,5 @@
 <img src="assets/studio.svg" width="100%" alt="A developer at a multi-screen desk, facing a skyline that changes between San Francisco, Dubai and New York" />
+<p align="center"><sub>This studio is live: the commits, repositories, coffee and cat come from my public GitHub activity.</sub></p>
 
 ## Hi, I'm Saurabh Lokhande
 
